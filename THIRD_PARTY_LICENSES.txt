@@ -1,0 +1,144 @@
+========================================================================
+PDF COLLECTOR — THIRD-PARTY SOFTWARE LICENSES & NOTICES
+========================================================================
+
+Application: PDF Collector
+Sole Lead Developer and Builder: Soham Samanta
+Distribution: Open-Source via GitHub (GNU AGPLv3-compatible with PyMuPDF)
+
+This software incorporates or bundles the following third-party open-source
+components. Each component remains the property of its respective copyright
+holders and is governed by its own license terms below.
+
+
+------------------------------------------------------------------------
+1. PyMuPDF (fitz) & MuPDF
+------------------------------------------------------------------------
+Project:   https://github.com/pymupdf/PyMuPDF
+           https://pymupdf.io/
+Copyright: Copyright (c) 2015-2026 Artifex Software, Inc.
+           (Originally created by Ruikai Liu and Harald Lieder;
+            acquired and maintained by Artifex Software, Inc.)
+License:   GNU Affero General Public License v3.0 (GNU AGPLv3)
+           or Artifex Commercial License
+
+Notice:
+PyMuPDF and the underlying MuPDF library are dual-licensed under the
+GNU Affero General Public License version 3 (AGPL-3.0) and a commercial
+license from Artifex Software, Inc.
+
+Because PDF Collector uses the open-source AGPLv3 edition of PyMuPDF:
+  - PDF Collector is distributed as open-source software via GitHub in
+    compliance with the GNU AGPLv3.
+  - Users are entitled to receive the complete corresponding source code
+    under the terms of the GNU AGPLv3.
+  - PyMuPDF/MuPDF producer and copyright metadata in generated PDFs are
+    preserved in accordance with AGPLv3 attribution guidelines.
+  - This software is provided WITHOUT ANY WARRANTY; without even the
+    implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+    PURPOSE.
+
+Full GNU AGPLv3 License Text:
+  https://www.gnu.org/licenses/agpl-3.0.txt
+
+
+------------------------------------------------------------------------
+2. Pillow (PIL Fork)
+------------------------------------------------------------------------
+Project:   https://github.com/python-pillow/Pillow
+License:   MIT-CMU License
+
+The Python Imaging Library (PIL) is
+
+    Copyright (c) 1997-2011 by Secret Labs AB
+    Copyright (c) 1995-2011 by Fredrik Lundh and contributors
+
+Pillow is the friendly PIL fork. It is
+
+    Copyright (c) 2010-2026 by Jeffrey 'Alex' Clark and contributors
+
+Like PIL, Pillow is licensed under the open source MIT-CMU License:
+
+By obtaining, using, and/or copying this software and/or its associated
+documentation, you agree that you have read, understood, and will comply
+with the following terms and conditions:
+
+Permission to use, copy, modify and distribute this software and its
+documentation for any purpose and without fee is hereby granted,
+provided that the above copyright notice appears in all copies, and that
+both that copyright notice and this permission notice appear in supporting
+documentation, and that the name of Secret Labs AB or the author not be
+used in advertising or publicity pertaining to distribution of the software
+without specific, written prior permission.
+
+SECRET LABS AB AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS
+SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS.
+IN NO EVENT SHALL SECRET LABS AB OR THE AUTHOR BE LIABLE FOR ANY SPECIAL,
+INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE
+OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
+
+
+------------------------------------------------------------------------
+3. PyInstaller (Used for Standalone Windows Executable Packaging)
+------------------------------------------------------------------------
+Project:   https://github.com/pyinstaller/pyinstaller
+Copyright: Copyright (c) 2010-2026, PyInstaller Development Team
+           Copyright (c) 2005-2009, Giovanni Bajo
+           Based on previous work under copyright (c) 2002 McMillan Enterprises, Inc.
+License:   GNU General Public License v2.0 or later WITH Bootloader Exception
+           (SPDX: GPL-2.0-or-later WITH Bootloader-exception)
+           Runtime hooks: Apache License 2.0
+
+Notice:
+PyInstaller is licensed under the GPLv2-or-later with a special Bootloader
+Exception that explicitly permits using PyInstaller to package and
+distribute applications (open-source or commercial) as standalone
+executables without imposing GPL terms on the packaged application.
+
+Full PyInstaller COPYING.txt:
+  https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
+
+
+------------------------------------------------------------------------
+4. Python & Standard Library
+------------------------------------------------------------------------
+Project:   https://www.python.org/
+Copyright: Copyright (c) 2001-2026 Python Software Foundation. All Rights Reserved.
+License:   Python Software Foundation License Version 2 (PSF-2.0)
+
+Notice:
+Python is distributed under the PSF License Version 2.0, which permits
+redistribution and use in source and binary forms, with or without
+modification, provided that the copyright notice and license terms are
+retained.
+
+Full PSF License Version 2.0:
+  https://docs.python.org/3/license.html
+
+
+------------------------------------------------------------------------
+5. Tcl/Tk (via Python Tkinter)
+------------------------------------------------------------------------
+Project:   https://www.tcl-lang.org/
+Copyright: Copyright (c) The Regents of the University of California,
+           Sun Microsystems, Inc., Scriptics Corporation, and other parties.
+License:   Tcl/Tk License (BSD-style permissive license)
+
+Notice:
+Permission to use, copy, modify, and distribute Tcl/Tk and its
+documentation for any purpose and without fee is granted under the
+Tcl/Tk License terms.
+
+Full Tcl/Tk License Terms:
+  https://www.tcl-lang.org/software/tcltk/license.html
+
+
+------------------------------------------------------------------------
+6. Operating System Component Note (Not Bundled)
+------------------------------------------------------------------------
+PDF Collector interfaces with Windows' built-in "Microsoft Print To PDF"
+printer driver already installed on the user's Windows 10/11 system via
+a Standard TCP/IP Raw Port on localhost (127.0.0.1:9100). No Microsoft
+driver binaries are redistributed with PDF Collector.
